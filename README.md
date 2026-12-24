@@ -1,2 +1,5 @@
-# codeaibc-zareen0-bags-product
-bags product by Zareen
+# bags product
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/bags-product/
